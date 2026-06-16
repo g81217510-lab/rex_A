@@ -1,0 +1,190 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>REX</title>
+    <meta name="description" content="REX — تصميم وبرمجة مواقع بهوية خاصة." />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Changa:wght@400;600;700&family=IBM+Plex+Sans+Arabic:wght@300;400;500;600&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="./styles.css" />
+  </head>
+  <body>
+    <div class="bg">
+      <div class="bg__glow bg__glow--a"></div>
+      <div class="bg__glow bg__glow--b"></div>
+      <div class="bg__brand" aria-hidden="true"></div>
+      <div class="bg__noise"></div>
+    </div>
+
+    <header class="topbar">
+      <div class="container topbar__inner">
+        <a class="brand" href="#home" aria-label="REX">
+          <span class="brand__mark">R E X</span>
+          <span class="brand__sub" data-i18n="brand.sub">هوية رقمية خاصة</span>
+        </a>
+
+        <nav class="nav" aria-label="Primary">
+          <a class="nav__link is-active" href="#about" data-i18n="nav.about">عنّي</a>
+          <a class="nav__link" href="#services" data-i18n="nav.services">الخدمات</a>
+          <a class="nav__link" href="#work" data-i18n="nav.work">الأعمال</a>
+          <a class="nav__link" href="#contact" data-i18n="nav.contact">التواصل</a>
+        </nav>
+
+        <div class="topbar__actions">
+          <button class="chip" type="button" id="langToggle" aria-label="Toggle language">
+            <span class="chip__dot"></span>
+            <span class="chip__text" data-i18n="lang.toggle">EN</span>
+          </button>
+          <a class="chip chip--ghost" href="./admin.html">
+            <span class="chip__icon" aria-hidden="true">✦</span>
+            <span class="chip__text" data-i18n="cta.admin">لوحة الإدارة</span>
+          </a>
+        </div>
+      </div>
+    </header>
+
+    <main>
+      <section class="hero container" id="home">
+        <div class="hero__grid">
+          <aside class="card heroCard" aria-label="REX Card">
+            <div class="heroCard__frame">
+              <div class="heroCard__media">
+                <img class="heroCard__logo" src="./rex_log.png" alt="REX Logo" />
+              </div>
+              <div class="heroCard__meta">
+                <div class="heroCard__label" data-i18n="hero.card.label">المجال</div>
+                <div class="heroCard__value" data-i18n="hero.card.value">تصميم + تطوير + تخصيص</div>
+              </div>
+              <a class="heroCard__arrow" href="#about" aria-label="Scroll">
+                <span aria-hidden="true">↙</span>
+              </a>
+            </div>
+          </aside>
+
+          <div class="heroCopy">
+            <div class="pill" data-i18n="hero.pill">تصميم وبرمجة مواقع حسب الطلب</div>
+            <h1 class="heroCopy__title" data-i18n="hero.title">أصمم وأبرمج مواقع بهوية خاصة تصنع حضورك</h1>
+            <p class="heroCopy__desc" data-i18n="hero.desc">
+              هذا الموقع يعرض هويتي ومشروعي REX، ويقدّم خدمة تصميم وبرمجة مواقع مخصصة حسب الطلب مع اهتمام
+              بالتفاصيل البصرية والخفة وسهولة التصفح.
+            </p>
+            <div class="heroCopy__actions">
+              <a class="btn btn--primary" href="#work" data-i18n="hero.cta.work">شاهد الأعمال</a>
+              <a class="btn btn--ghost" href="#contact">
+                <span class="btn__icon" aria-hidden="true">✉</span>
+                <span data-i18n="hero.cta.contact">تواصل معي</span>
+              </a>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section class="section container" id="about">
+        <div class="split">
+          <div class="split__copy">
+            <div class="eyebrow" data-i18n="about.eyebrow">عنّي</div>
+            <h2 class="h2" data-i18n="about.title">أصمم تجربة بصرية وأطوّرها حتى تكون جاهزة للعرض</h2>
+            <p class="p" data-i18n="about.desc">
+              أجمع بين التصميم والتطوير في واجهة واحدة، بحيث تكون النتيجة موقعًا عمليًا أنيقًا، سهل التعديل،
+              وسريعًا في الأداء.
+            </p>
+          </div>
+
+          <div class="glass">
+            <p class="glass__lead" data-i18n="about.glass">
+              REX هو توجّه إبداعي يجمع بين التصميم والتطوير في واجهة واحدة، بحيث تكون النتيجة موقعًا عمليًا
+              أنيقًا وسهل التعديل والعرض.
+            </p>
+            <div class="features">
+              <div class="feature">
+                <div class="feature__icon" aria-hidden="true">◎</div>
+                <div class="feature__title" data-i18n="about.f1.t">تخصيص حسب الطلب</div>
+                <div class="feature__desc" data-i18n="about.f1.d">كل مشروع بشكل فريد وفق أسلوب العميل وهدفه.</div>
+              </div>
+              <div class="feature">
+                <div class="feature__icon" aria-hidden="true">⌁</div>
+                <div class="feature__title" data-i18n="about.f2.t">برمجة خفيفة وعملية</div>
+                <div class="feature__desc" data-i18n="about.f2.d">صفحة واحدة، ملفات قليلة، وسرعة عالية.</div>
+              </div>
+              <div class="feature">
+                <div class="feature__icon" aria-hidden="true">◈</div>
+                <div class="feature__title" data-i18n="about.f3.t">هوية بصرية واضحة</div>
+                <div class="feature__desc" data-i18n="about.f3.d">ألوان وخطوط متناسقة تعكس حضورك.</div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section class="section container" id="services">
+        <div class="sectionHead">
+          <div class="eyebrow" data-i18n="services.eyebrow">الخدمات</div>
+          <h2 class="h2" data-i18n="services.title">هوية خاصة، تنفيذ مخصص، وموقع جاهز للظهور</h2>
+          <p class="p" data-i18n="services.desc">
+            التركيز هنا على الجمع بين الشكل والوظيفة بسلاسة: تصميم نظيف، بناء سريع، وتجربة واضحة من أول زيارة.
+          </p>
+        </div>
+
+        <div class="cardsGrid" id="servicesGrid"></div>
+      </section>
+
+      <section class="section container" id="work">
+        <div class="sectionHead">
+          <div class="eyebrow" data-i18n="work.eyebrow">الأعمال</div>
+          <h2 class="h2" data-i18n="work.title">مكان واحد لعرض أعمالك كصورة أو فيديو</h2>
+          <p class="p" data-i18n="work.desc">بطاقات كبيرة وواضحة: صورة/فيديو مع وصف مختصر بدون تعقيد.</p>
+        </div>
+
+        <div class="workGrid" id="workGrid"></div>
+      </section>
+
+      <section class="section container" id="contact">
+        <div class="split split--reverse">
+          <div class="split__copy">
+            <div class="eyebrow" data-i18n="contact.eyebrow">التواصل</div>
+            <h2 class="h2" data-i18n="contact.title">جاهز أبدأ مشروعك بهوية خاصة</h2>
+            <p class="p" data-i18n="contact.desc">تواصل معي لاختيار الحل الأنسب لخدمتك وتصميم مشروعك بسعر مناسب.</p>
+          </div>
+
+          <div class="contactCards">
+            <article class="card contactCard">
+              <div class="contactCard__icon" aria-hidden="true">✉</div>
+              <div class="contactCard__label" data-i18n="contact.email.label">البريد الإلكتروني</div>
+              <div class="contactCard__value" id="emailValue">hello@rex.dev</div>
+              <div class="contactCard__actions">
+                <button class="miniBtn" type="button" data-copy="#emailValue" data-i18n="contact.copy">نسخ</button>
+                <a class="miniBtn miniBtn--solid" id="emailLink" href="mailto:hello@rex.dev" data-i18n="contact.send">إرسال بريد</a>
+              </div>
+            </article>
+
+            <article class="card contactCard">
+              <div class="contactCard__icon" aria-hidden="true">☎</div>
+              <div class="contactCard__label" data-i18n="contact.phone.label">رقم التواصل</div>
+              <div class="contactCard__value" id="phoneValue">+966500000000</div>
+              <div class="contactCard__actions">
+                <button class="miniBtn" type="button" data-copy="#phoneValue" data-i18n="contact.copy">نسخ</button>
+                <a class="miniBtn miniBtn--solid" id="phoneLink" href="tel:+966500000000" data-i18n="contact.call">اتصال</a>
+              </div>
+            </article>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <footer class="footer">
+      <div class="container footer__inner">
+        <div class="footer__left">REX</div>
+        <div class="footer__right" data-i18n="footer.rights">© جميع الحقوق محفوظة</div>
+      </div>
+    </footer>
+
+    <div class="toast" id="toast" role="status" aria-live="polite"></div>
+    <script src="./app.js" defer></script>
+  </body>
+</html>
+

@@ -1,0 +1,70 @@
+{
+  "contact": {
+    "email": "g81217510@gmail.com",
+    "phone": "+966567401690"
+  },
+  "services": [
+    {
+      "id": "s1",
+      "title": {
+        "ar": "تصميم واجهات بهوية خاصة",
+        "en": "Brand-led UI design"
+      },
+      "desc": {
+        "ar": "واجهة متناسقة مع هويتك وتفاصيل ترفع حضورك.",
+        "en": "A UI aligned with your identity and crafted details."
+      }
+    },
+    {
+      "id": "s2",
+      "title": {
+        "ar": "برمجة خفيفة وسريعة",
+        "en": "Fast & clean development"
+      },
+      "desc": {
+        "ar": "تنفيذ بدون تعقيد مع اهتمام بالأداء.",
+        "en": "A simple build that stays fast and reliable."
+      }
+    },
+    {
+      "id": "s3",
+      "title": {
+        "ar": "تخصيص كامل للأقسام",
+        "en": "Section customization"
+      },
+      "desc": {
+        "ar": "أقسام مرنة حسب احتياجك وهدفك.",
+        "en": "Flexible sections based on your goals."
+      }
+    },
+    {
+      "id": "s4",
+      "title": {
+        "ar": "صفحة أعمال قابلة للتحديث",
+        "en": "Update-friendly work section"
+      },
+      "desc": {
+        "ar": "تنظيم المعروضات بطريقة سهلة وواضحة.",
+        "en": "A clear layout for showcasing projects."
+      }
+    }
+  ],
+  "work": [
+    {
+      "id": "w1",
+      "tag": {
+        "ar": "صورة",
+        "en": "Image"
+      },
+      "title": {
+        "ar": "صفحة مشروع مخصص",
+        "en": "Custom project page"
+      },
+      "desc": {
+        "ar": "يمكن تحويل هذا العنصر إلى فيديو مباشرةً عند إضافة رابط صالح.",
+        "en": "This tile can be switched to video later by adding a valid URL."
+      },
+      "imageUrl": "/uploads/1781581234066-9f43b8472ee5.png"
+    }
+  ]
+}

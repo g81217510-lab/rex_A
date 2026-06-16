@@ -1,0 +1,112 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>REX — لوحة الإدارة</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Changa:wght@400;600;700&family=IBM+Plex+Sans+Arabic:wght@300;400;500;600&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="./styles.css" />
+    <link rel="stylesheet" href="./admin.css" />
+  </head>
+  <body>
+    <div class="bg">
+      <div class="bg__glow bg__glow--a"></div>
+      <div class="bg__glow bg__glow--b"></div>
+      <div class="bg__brand" aria-hidden="true"></div>
+      <div class="bg__noise"></div>
+    </div>
+
+    <header class="topbar">
+      <div class="container topbar__inner">
+        <a class="brand" href="./index.html" aria-label="REX">
+          <span class="brand__mark">R E X</span>
+          <span class="brand__sub">لوحة الإدارة</span>
+        </a>
+        <div class="topbar__actions">
+          <a class="chip chip--ghost" href="./index.html">
+            <span class="chip__icon" aria-hidden="true">↩</span>
+            <span class="chip__text">رجوع للموقع</span>
+          </a>
+        </div>
+      </div>
+    </header>
+
+    <main class="container admin">
+      <section class="admin__login card" id="loginCard">
+        <h1 class="admin__title">تسجيل الدخول</h1>
+        <p class="admin__hint">ادخل كود الدخول للوصول للوحة التحكم.</p>
+        <div class="admin__row">
+          <input class="admin__input" id="passcodeInput" type="password" autocomplete="current-password" placeholder="Passcode" />
+          <button class="btn btn--primary" id="loginBtn" type="button">دخول</button>
+        </div>
+        <p class="admin__error" id="loginError" aria-live="polite"></p>
+      </section>
+
+      <section class="admin__panel" id="panel" hidden>
+        <div class="adminGrid">
+          <section class="card adminCard">
+            <h2 class="adminCard__title">بيانات التواصل</h2>
+            <div class="formGrid">
+              <label class="field">
+                <span class="field__label">البريد</span>
+                <input class="admin__input" id="emailInput" type="email" placeholder="email@example.com" />
+              </label>
+              <label class="field">
+                <span class="field__label">رقم التواصل</span>
+                <input class="admin__input" id="phoneInput" type="text" placeholder="+966..." />
+              </label>
+            </div>
+          </section>
+
+          <section class="card adminCard">
+            <h2 class="adminCard__title">الخدمات</h2>
+            <div class="adminCard__actions">
+              <button class="miniBtn miniBtn--solid" id="addServiceBtn" type="button">إضافة خدمة</button>
+            </div>
+            <div class="list" id="servicesList"></div>
+          </section>
+
+          <section class="card adminCard adminCard--wide">
+            <h2 class="adminCard__title">الأعمال</h2>
+            <div class="adminCard__actions">
+              <button class="miniBtn miniBtn--solid" id="addWorkBtn" type="button">إضافة عمل</button>
+            </div>
+            <div class="list" id="workList"></div>
+          </section>
+
+          <section class="card adminCard">
+            <h2 class="adminCard__title">تغيير كود الدخول</h2>
+            <div class="formGrid">
+              <label class="field">
+                <span class="field__label">الكود الحالي</span>
+                <input class="admin__input" id="currentPasscode" type="password" autocomplete="current-password" />
+              </label>
+              <label class="field">
+                <span class="field__label">الكود الجديد</span>
+                <input class="admin__input" id="newPasscode" type="password" autocomplete="new-password" />
+              </label>
+            </div>
+            <div class="adminCard__actions">
+              <button class="miniBtn miniBtn--solid" id="changePasscodeBtn" type="button">تغيير</button>
+            </div>
+          </section>
+        </div>
+
+        <div class="adminFooter">
+          <button class="btn btn--primary" id="saveBtn" type="button">حفظ التغييرات</button>
+          <button class="btn btn--ghost" id="logoutBtn" type="button">تسجيل خروج</button>
+          <span class="adminFooter__status" id="status" aria-live="polite"></span>
+        </div>
+      </section>
+    </main>
+
+    <div class="toast" id="toast" role="status" aria-live="polite"></div>
+    <script src="./admin.js" defer></script>
+  </body>
+</html>
+
